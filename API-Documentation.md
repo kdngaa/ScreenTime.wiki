@@ -17,8 +17,8 @@ Edit/update comment
 Remove comment
 
 
-## Playlists
-# Users can create, view, edit, and delete playlist
+# Playlists
+## Users can create, view, edit, and delete playlist
 * GET /api/users/:userId/playlists
 Get all user's playlists
 * POST /api/users/:userId/playlists
