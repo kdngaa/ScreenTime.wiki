@@ -16,3 +16,4 @@
 # Likes (BONUS)
 * Logged in users are able to like, or unlike others videos
 * Logged out users can't like or unlike other's videos
+* Logged in users are able to see their likes videos
