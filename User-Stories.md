@@ -20,3 +20,7 @@
 * [C] I want to be able to like any video on the browser
 * [R] I want to see my liked video being displayed on the browser
 * [D] I want to be able to remove my like in any video of my choosing
+
+# Chat
+* [C] I want to be able to chat/send a message to other users
+* [R] I want to be able to read my message and messages that was sent to me by other users
