@@ -13,6 +13,6 @@
 * Logged in users are able to comment, edit, and delete their own comments on other's videos as well as reading other's comments
 * Logged out users can read other's comments on videos but cannot comment, edit, or delete their own comments
 
-# Likes
+# Likes (BONUS)
 * Logged in users are able to like, or unlike others videos
 * Logged out users can't like or unlike other's videos
