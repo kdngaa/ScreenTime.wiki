@@ -16,3 +16,7 @@
 # Likes (BONUS)
 * Logged in users are able to like, or unlike others videos
 * Logged out users can't like or unlike other's videos
+
+# Chat (BONUS)
+* Logged in users are able to chat with other logged in users through socket.io
+* Logged out users cannot chat with other users without logging in
