@@ -1,8 +1,8 @@
 Users
-  User can sign up for an account
-  User can log in with the account they signed up with
-  User can logout of the account
-  Demo-user (account pre-made for demonstration purposes) can sign in to gain access to the site and its functionality 
+* User can sign up for an account
+* User can log in with the account they signed up with
+* User can logout of the account
+* Demo-user (account pre-made for demonstration purposes) can sign in to gain access to the site and its functionality 
 
 Videos
   Logged in users can watch, create, edit, and delete their own videos
