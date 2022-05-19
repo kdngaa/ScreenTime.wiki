@@ -3,11 +3,11 @@
 * [R] I want to be notified that I am a logged in users
 * [U] I want to be able to edit my user account, whether it is changing my username and profile picture
 
-# Playlist
-* [C] I want to be able to save videos into my playlist
-* [R] I want to see my newly created playlist with videos I chose to add
-* [U] I want to be able to update my playlist's name and description
-* [D] I want to be able to remove my own playlist that I created
+# Videos
+* [C] I want to be able to upload any video of my choosing, with a title, and description of my choosing
+* [R] I want to see my newly created video being displayed and is playable on the browser
+* [U] I want to be able to update my videos and its information (description, title)
+* [D] I want to be able to remove my own created videos seemlessly 
 
 # Comments
 * [C] I want to be able to comment on every video on the browser, including my own
@@ -25,8 +25,9 @@
 * [C] I want to be able to chat/send a message to other users
 * [R] I want to be able to read my message and messages that was sent to me by other users
 
-# Videos
-* [C] I want to be able to upload any video of my choosing, with a thumbnail, title, and description of my choosing
-* [R] I want to see my newly created video being displayed and is playable on the browser
-* [U] I want to be able to update my videos and its information (thumbnail, description, title)
-* [D] I want to be able to remove my own created videos seemlessly 
+
+# Playlist
+* [C] I want to be able to save videos into my playlist
+* [R] I want to see my newly created playlist with videos I chose to add
+* [U] I want to be able to update my playlist's name and description
+* [D] I want to be able to remove my own playlist that I created
